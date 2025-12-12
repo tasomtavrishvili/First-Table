@@ -1,8 +1,17 @@
-table{
-    border: 1px 
+* {
+    box-sizing: border-box;
+}
+table {
+    border: 1px solid black;
     width: 400px;
     height: 200px;
+    border-collapse: collapse;
+  
+    td,
+    th {
+      border: 1px solid red
+      text-align:center;
+      padding: 30px;
 
-   td, th {
-    border: 1px solid black
-   }
+    }
+  }
