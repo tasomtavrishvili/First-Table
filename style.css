@@ -1,0 +1,8 @@
+table{
+    border: 1px 
+    width: 400px;
+    height: 200px;
+
+   td, th {
+    border: 1px solid black
+   }
